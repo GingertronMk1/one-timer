@@ -9,7 +9,7 @@
     },
     "devDependencies": {
         "@tailwindcss/vite": "^4.0.0",
-        "concurrently": "^10.0.3",
+        "concurrently": "^10.1.0",
         "laravel-vite-plugin": "^3.1",
         "prettier": "^3.10.2",
         "prettier-plugin-blade": "^3.3.3",
